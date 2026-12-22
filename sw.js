@@ -1,5 +1,5 @@
 // App shell works offline. The live menu is kept by the app itself. Orders and accounts always go to the network.
-const V='bee-9f54f1d023',SHELL=["./","app.css","app.js","fonts/anybody-r.woff2","fonts/anybody.woff2","fonts/instrument-r.woff2","fonts/instrument.woff2","index.html","js/chunk-YX7IGQRU.js","img/burger3d.webp","icons/icon-192.png"];
+const V='bee-9deaee9f20',SHELL=["./","app.css","app.js","fonts/archivo-r.woff2","fonts/archivo.woff2","fonts/cooper-logo.woff2","index.html","js/chunk-56JJMAUS.js","img/burger3d.webp","icons/icon-192.png"];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V&&x!=='bee-photos').map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!=='GET')return;

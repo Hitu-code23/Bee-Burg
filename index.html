@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Bee Burg</title>
-<meta name="claude:search" content="Food-ordering app for Bee Burg, a pure-veg burger restaurant on Hoshiarpur Road, Rama Mandi, Jalandhar. Home, Menu, Offers, Orders and Account tabs, dish options, cart, checkout and live order status, plus a staff app for orders, menu, offers, shop settings and sales. Features a photoreal 3D burger in warm charcoal, sign yellow and toasted-bun colours.">
+<meta name="claude:search" content="Food-ordering app for Bee Burg, a pure-veg burger restaurant on Hoshiarpur Road, Rama Mandi, Jalandhar. Home, Menu, Offers, Orders and Account tabs, dish options, cart, checkout and live order status, plus a staff app for orders, menu, offers, shop settings and sales. Features a photoreal 3D burger in a bold yellow and black poster style.">
 <meta name="description" content="Order pure-veg burgers, pizza, noodles and more from Bee Burg, Rama Mandi, Jalandhar.">
-<meta name="theme-color" content="#1E1916">
+<meta name="theme-color" content="#FFCB14">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-180.png">
@@ -14,25 +14,25 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="apple-mobile-web-app-title" content="Bee Burg">
-<link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="app.css">
 </head>
 <body class="boot">
 <a class="sr" href="#menu">Skip to the menu</a>
 
 <div class="offbar" role="status">You're offline. Showing the last menu we saved.</div>
-<header class="hdr dark"><div class="wrap">
+<header class="hdr"><div class="wrap">
   <a class="logo" href="#home" aria-label="Bee Burg home">BEE BURG</a>
-  <button class="place" data-act="place"></button>
-  <nav class="hnav" aria-label="Main"><a href="#home" data-nav="home">Home</a><a href="#menu" data-nav="menu">Menu</a><a href="#offers" data-nav="offers">Offers</a><a href="#orders" data-nav="orders">Orders</a><a href="#account" data-nav="account">Account</a></nav>
-  <button class="find" data-act="search"><svg class="i s"><use href="#i-search"/></svg>Search</button>
-  <button class="ib sico" data-act="search" aria-label="Search the menu"><svg class="i"><use href="#i-search"/></svg></button>
+  <button class="place glass" data-act="place" aria-label="Order type and address"></button>
+  <nav class="hnav glass" aria-label="Main"><a href="#home" data-nav="home">Home</a><a href="#menu" data-nav="menu">Menu</a><a href="#offers" data-nav="offers">Offers</a><a href="#orders" data-nav="orders">Orders</a><a href="#account" data-nav="account">Account</a></nav>
+  <button class="find glass" data-act="search"><svg class="i s"><use href="#i-search"/></svg>Search</button>
+  <button class="ib sico glass" data-act="search" aria-label="Search the menu"><svg class="i"><use href="#i-search"/></svg></button>
   <button class="cartb" data-act="cart"><svg class="i"><use href="#i-bag"/></svg>Cart<span class="n num" data-count>0</span></button>
 </div></header>
-<main id="app" tabindex="-1" style="outline:0"><div class="load" aria-label="Loading"><span class="sign">BEE BURG</span></div></main>
+<main id="app" tabindex="-1" style="outline:0"><div class="load" aria-label="Loading"><span class="logo">BEE BURG</span></div></main>
 <footer class="ftr dark"><div class="wrap"><div class="end"><span>© 2026 Bee Burg, Rama Mandi, Jalandhar. Food photos are stand-ins until Bee Burg's own shoot.</span><a href="https://velorienstudiocreative.com" target="_blank" rel="noopener">Website by <b>Velorien</b></a></div></div></footer>
 <button class="cartbar" id="cartbar" data-act="cart" aria-label="View cart"></button>
-<nav class="dock" aria-label="Main"><a href="#home" data-nav="home"><svg class="i"><use href="#i-home"/></svg>Home</a><a href="#menu" data-nav="menu"><svg class="i"><use href="#i-menu"/></svg>Menu</a><a href="#offers" data-nav="offers"><svg class="i"><use href="#i-tag"/></svg>Offers</a><a href="#orders" data-nav="orders"><svg class="i"><use href="#i-list"/></svg>Orders</a><a href="#account" data-nav="account"><svg class="i"><use href="#i-user"/></svg>Account</a></nav>
+<nav class="dock glass" aria-label="Main"><a href="#home" data-nav="home"><svg class="i"><use href="#i-home"/></svg>Home</a><a href="#menu" data-nav="menu"><svg class="i"><use href="#i-menu"/></svg>Menu</a><a href="#offers" data-nav="offers"><svg class="i"><use href="#i-tag"/></svg>Offers</a><a href="#orders" data-nav="orders"><svg class="i"><use href="#i-list"/></svg>Orders</a><a href="#account" data-nav="account"><svg class="i"><use href="#i-user"/></svg>Account</a></nav>
 <dialog class="drawer" id="cartDlg" aria-label="Your cart"></dialog>
 <dialog class="itemd" id="itemDlg"></dialog>
 <dialog class="sheet" id="searchDlg" aria-label="Search the menu"><div class="hd"><label class="box"><svg class="i s"><use href="#i-search"/></svg><span class="sr">Search the menu</span><input id="searchIn" type="text" inputmode="search" enterkeyhint="search" placeholder="Paneer, noodles, fries" autocomplete="off"></label><button class="ib" data-act="close" aria-label="Close search"><svg class="i"><use href="#i-x"/></svg></button></div><div class="bd" id="searchOut" aria-live="polite"></div></dialog>
@@ -53,6 +53,7 @@
 <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
 <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
 <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16M13.500 5.500 20 12l-6.500 6.500"/></symbol>
 <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3 6.6 7 .8-5.2 4.8 1.4 7L12 17.7 5.8 21.2l1.4-7L2 9.4l7-.8Z"/></symbol>
 <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 16.5V11.5M12 8v.01"/></symbol>
 <symbol id="k-burger" viewBox="0 0 24 24"><path d="M3.5 10.5a8.5 6.5 0 0 1 17 0Z"/><path d="M3 14c2 0 2 1.5 4 1.5S9.5 14 12 14s3 1.5 5 1.5S19 14 21 14"/><path d="M4 18h16v.5a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 18.5Z"/></symbol>
@@ -60,6 +61,14 @@
 <symbol id="k-bowl" viewBox="0 0 24 24"><path d="M3 12h18a9 9 0 0 1-6 8.5H9A9 9 0 0 1 3 12Z"/><path d="M7 12V9a2.2 2.2 0 0 1 4.4 0v3M11.4 9a2.2 2.2 0 0 1 4.4 0v3M14 5l7-2"/></symbol>
 <symbol id="k-sand" viewBox="0 0 24 24"><path d="M3 9 12 4l9 5Z"/><path d="M3 9v3h18V9M3 12l2 2 2.5-2 2.5 2 2-2 2 2 2.5-2 2.5 2 2-2M3 16h18v3H3Z"/></symbol>
 <symbol id="k-wrap" viewBox="0 0 24 24"><path d="M7 8.5 9 21h6l2-12.5"/><ellipse cx="12" cy="7" rx="6" ry="3.5"/><path d="M7.7 13 16.3 10M8.4 17.5l7.6-2.7"/></symbol>
+<symbol id="k-pasta" viewBox="0 0 24 24"><path d="M3 12.5h18a9 9 0 0 1-6 8H9a9 9 0 0 1-6-8Z"/><path d="M6 12.5c0-3 3-3 3-5.500M10 12.500c0-3 3-3 3-6M14 12.500c0-3 3.500-2.500 3.500-5.500"/></symbol>
+<symbol id="k-noodle" viewBox="0 0 24 24"><path d="M3 11.500h18a9 9 0 0 1-6 8.500H9a9 9 0 0 1-6-8.500Z"/><path d="M8 11.500V4M11 11.500V3.500M14 11.500V3M5 6.200l15-2.700"/></symbol>
+<symbol id="k-thali" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.200"/><circle cx="7.600" cy="10" r="1.900"/><circle cx="12" cy="6.900" r="1.900"/><circle cx="16.400" cy="10" r="1.900"/><path d="M9 18.500c-1.300-3 .400-5.600 3-5.600s4.300 2.600 3 5.600"/><path d="M11 15.500h.01M13.200 16.600h.01"/></symbol>
+<symbol id="k-curry" viewBox="0 0 24 24"><path d="M4 11h16v3a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6Z"/><path d="M4 12.500H2M20 12.500h2M9 7.500c-1-1.200 1-2 0-3.500M12.500 7.500c-1-1.200 1-2 0-3.500M16 7.500c-1-1.200 1-2 0-3.500"/></symbol>
+<symbol id="k-naan" viewBox="0 0 24 24"><path d="M4 20.300C2.300 15 6 6.500 17.500 3.200c1.800-.500 3.300.900 2.900 2.700C18.500 15.500 12 22 7 21.700c-1.500-.100-2.600-.400-3-1.400Z"/><path d="M15.500 7.500l-1.800 1.800M11.500 10.500l-1.800 1.800M14.500 12.500l-1.800 1.800M8 15l-1.500 1.500M10.800 16.300l-1.200 1.200"/></symbol>
+<symbol id="k-salad" viewBox="0 0 24 24"><path d="M3 12h18a9 9 0 0 1-6 8.500H9A9 9 0 0 1 3 12Z"/><path d="M5.500 12c-1-3.500 2-6 4.500-4.500C10.500 4 15 3.500 16 7c3-.300 4 2.500 2.800 5M10 7.500c.800 1.200 1 2.700.800 4.500M16 7c-1 1.200-1.500 3-1.500 5"/></symbol>
+<symbol id="k-shake" viewBox="0 0 24 24"><path d="M6.500 9.500h11L16 21H8Z"/><path d="M5.500 9.500h13M7.500 9.500a4.500 4.500 0 0 1 9 0M13 5.200 15 2h2.500"/></symbol>
+<symbol id="k-drink" viewBox="0 0 24 24"><path d="M6 7h12l-1.500 14h-9Z"/><path d="M6.700 12.500h10.600M12.500 7 14 2.500h3"/><circle cx="10.200" cy="16.300" r="1"/><circle cx="13.600" cy="17.600" r="1"/></symbol>
 <symbol id="k-fries" viewBox="0 0 24 24"><path d="M5 11h14l-1.5 10h-11Z"/><path d="M7 11V5h2.5v6M9.5 11V3H12v8M12 11V4.5h2.5V11M14.5 11V6H17v5"/></symbol>
 <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 4h8l10 10-7 7L4 11Z"/><circle cx="8" cy="8.5" r="1.2"/></symbol>
 <symbol id="i-list" viewBox="0 0 24 24"><path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2Z"/><path d="M9 8h6M9 12h6"/></symbol>
