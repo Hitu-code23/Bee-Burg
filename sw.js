@@ -1,5 +1,5 @@
 // App shell works offline. The live menu is kept by the app itself. Orders and accounts always go to the network.
-const V='bee-0c313848cf',SHELL=["./","app-12516874.css","app-ZKP6LYVK.js","fonts/archivo-r.woff2","fonts/archivo.woff2","fonts/cooper-logo.woff2","index.html","js/chunk-LHPTISI3.js","img/open-1.webp?v=3fba8e74","img/open-2.webp?v=3fba8e74","img/open-3.webp?v=3fba8e74","img/open-4.webp?v=3fba8e74","img/open-5.webp?v=3fba8e74","img/burger3d.webp?v=3fba8e74","icons/icon-192.png"];
+const V='bee-29839acda3',SHELL=["./","app-39331041.css","app-OTOUMFKK.js","fonts/archivo-r.woff2","fonts/archivo.woff2","fonts/cooper-logo.woff2","index.html","js/chunk-P22RFZA7.js","img/open-1.webp?v=3fba8e74","img/open-2.webp?v=3fba8e74","img/open-3.webp?v=3fba8e74","img/open-4.webp?v=3fba8e74","img/open-5.webp?v=3fba8e74","img/burger3d.webp?v=3fba8e74","icons/icon-192.png"];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V&&x!=='bee-photos').map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!=='GET')return;
